@@ -1,0 +1,7 @@
+{
+    "hardware_params": {
+        "INTEGER_BITS":  16,
+        "FRACTION_BITS": 16,
+        "LOG2_LUT_SIZE": 6
+    }
+}
